@@ -1,9 +1,9 @@
-# Maintainer: Jerome Rose <jrose[dot]pub[at]gmail[dot]com>
+# Maintainer: Christian Shtarkov <ops[plus]git[at]shtarkov[dot]net>
 pkgname=sfemovie-git
 pkgver=1
-pkgrel=2
+pkgrel=3
 pkgdesc="sfeMovie is a simple C++ library that lets you play movies in SFML based applications. It relies on FFmpeg to read medias and remains consistent with SFML's naming conventions."
-url="https://github.com/Yalir/sfeMovie"
+url="https://github.com/cshtarkov/sfeMovie"
 arch=('x86_64' 'i686')
 license=('LGPLv2.1')
 depends=('sfml' 'ffmpeg')
@@ -17,7 +17,7 @@ backup=()
 source=()
 md5sums=()
 _pkgnameshort=sfeMovie
-_gitsource=https://github.com/Yalir/sfeMovie.git
+_gitsource=https://github.com/cshtarkov/sfeMovie.git
 _gitbranch=master
 
 build() {
